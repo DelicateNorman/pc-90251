@@ -1,0 +1,25 @@
+2 12*h**2 27*h**2 - 6*h*q - q**2/2
+4 1728*h**4 6372*h**4 - 864*h**3*q - 72*h**2*q**2 - 8*h*q**3 - q**4/2
+6 435456*h**6 omitted
+8 143327232*h**8 omitted
+Keys (degree, marked perimeter, subleading flag):
+(2, 0, 0) 12
+(2, 0, 1) 27
+(2, 1, 1) -6
+(2, 2, 1) -1/2
+(4, 0, 0) 1728
+(4, 0, 1) 6372
+(4, 1, 1) -864
+(4, 2, 1) -72
+(4, 3, 1) -8
+(4, 4, 1) -1/2
+(6, 0, 0) 435456
+(8, 0, 0) 143327232
+Exact tag polynomials 30 no-subtraction mutations rejected 30
+P 1 ascending -0.7154614481396299919642 0.1580885059368063665344
+P 2 ascending -1.859268484350924356359 0.4962793542860577860323 0.03782349217387435646647
+P 3 ascending -9.485145071074617426612 0.8909865454546639119279 0.1365827954649128209267 0.01798742905811534529878
+Loop vs independent polygon coefficients: 12
+n = 10^45, log saddle ratio 1.75382019e-9
+n = 10^72, log saddle ratio 1.11872061e-17
+Wrong bulk dimension, missing factor two and both width shifts detected
